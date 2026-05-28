@@ -1,0 +1,44 @@
+{
+  "buildings": [
+    {
+      "id": 1,
+      "name": "第一教学楼",
+      "floorCount": 6,
+      "roomCount": 24,
+      "electricity": 1234,
+      "water": 456,
+      "monthElectricity": [120, 130, 140, 150, 160, 170, 180, 190, 200, 210, 220, 230],
+      "monthWater": [50, 55, 60, 65, 70, 75, 80, 82, 85, 90, 95, 100],
+      "dayElectricity": [15, 18, 20, 22, 19, 17, 16],
+      "dayWater": [5, 6, 6.5, 7, 6.8, 6.2, 5.9]
+    },
+    {
+      "id": 2,
+      "name": "第二教学楼",
+      "floorCount": 5,
+      "roomCount": 20,
+      "electricity": 980,
+      "water": 320,
+      "monthElectricity": [100, 110, 115, 120, 125, 130, 135, 140, 145, 150, 155, 160],
+      "monthWater": [40, 42, 44, 46, 48, 50, 52, 54, 55, 56, 58, 60],
+      "dayElectricity": [12, 14, 16, 18, 17, 15, 13],
+      "dayWater": [4, 4.5, 5, 5.2, 5, 4.8, 4.6]
+    },
+    {
+      "id": 3,
+      "name": "第三教学楼",
+      "floorCount": 4,
+      "roomCount": 16,
+      "electricity": 760,
+      "water": 220,
+      "monthElectricity": [80, 85, 90, 95, 100, 105, 110, 112, 115, 118, 120, 125],
+      "monthWater": [30, 31, 32, 33, 34, 35, 36, 36.5, 37, 38, 39, 40],
+      "dayElectricity": [10, 11, 12, 13, 12.5, 12, 11.5],
+      "dayWater": [3.5, 3.8, 4, 4.2, 4.1, 4.0, 3.9]
+    }
+  ],
+  "trends": {
+    "last7DaysElectricity": [37, 43, 48, 53, 49, 44, 40],
+    "last7DaysWater": [12.5, 14.3, 15.5, 16.2, 15.8, 15.0, 13.8]
+  }
+}
